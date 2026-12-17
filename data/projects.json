@@ -1,7 +1,7 @@
 [
   {
     "id": "reversGalactique",
-    "title": "Revers Galactique - 3D, Programmation",
+    "title": "Revers Galactique",
     "shortTitle": "Revers Galactique",
     "creationYear": 2024,
     "description": "Un jeu Unity où les joueurs affrontent des aliens avec une raquette et une balle de tennis. Réalisé en équipe dans le cadre du cours « Réalité virtuelle » par Jérémy Roy-Côté, <a href=\"https://samesthumain.github.io/\">Samuel Desmeules-Voyer</a>, <a href=\"https://alexandregervaiscode.github.io/Alexandre-Gervais-Portfolio/\">Alexandre Gervais</a> et <a href=\"https://michaelu-d.github.io/portfolio/\">Michaël Un Dupré</a>.",
@@ -40,10 +40,16 @@
   },
   {
     "id": "C0NDU8",
-    "title": "C0N DU8 - Programmation",
+    "title": "C0N DU8",
     "shortTitle": "C0N DU8",
     "creationYear": 2024,
-    "description": "Un jeu de course Unity où le joueur contrôle une moto à l’aide d’un vélo stationnaire. Réalisé comme projet final de technique. <a href=\"https://gearshift-games.github.io/Web-C0N-DU8/#/\">Site web du projet</a>.",
+    "description": "Un jeu de course Unity où le joueur contrôle une moto à l’aide d’un vélo stationnaire. Réalisé comme projet final de technique.",
+    "links": [
+      {
+        "label": "Site web du projet",
+        "url": "https://gearshift-games.github.io/Web-C0N-DU8/#/"
+      }
+    ],
     "contributions": [
       "Intégration des commandes du vélo à Unity avec TouchDesigner et Arduino.",
       "Système de détection du joueur en dernière position.",
@@ -104,11 +110,18 @@
     "title": "Wizboys",
     "shortTitle": "Wizboys",
     "creationYear": 2026,
-    "description": "Wizboys réunit de 2 à 4 joueurs en local dans des duels de sorciers sur des arènes variées. Les joueurs composent leurs sorts et tentent de remporter chaque affrontement. Développé avec Unity et C# pour Nintendo Switch lors d’une game jam. <a href=\"https://www.nintendo.com/us/store/products/wizboyz-switch/\">Page du jeu sur Nintendo</a>.",
+    "description": "Wizboyz est un jeu de duels de sorciers en multijoueur local de 2 à 4 joueurs, chaque joueur personnalise son sorcier, sorts et apparence, et s'affrontent dans une arène jusqu'au dernier en vie. Ce projet est né d'un game jam remporté à l'UQAT et a ensuite été poursuivi pendant l'été jusqu'à sa sortie sur le Nintendo eShop.",
+    "links": [
+      {
+        "label": "Page du jeu sur Nintendo",
+        "url": "https://www.nintendo.com/us/store/products/wizboyz-switch/"
+      }
+    ],
     "contributions": [
       "Travail sur les sorts et leur mise en place.",
       "Travail sur le déplacement du personnage et la logique de certains niveaux.",
-      "Optimisation du jeu, intégration des effets et mise en place du système sonore."
+      "Optimisation du jeu, intégration des effets, refonte du système de sorts.",
+      "Création du système de sons."
     ],
     "thumbnail": "Assets/Jeu_Video/Wizboyz/AppArt.png",
     "tags": [
@@ -133,17 +146,17 @@
     "sections": [
       {
         "heading": "Niveau désert",
-        "text": null,
+        "text": "La partie centrale du niveau tombe quand un joueur perd 2 vies.",
         "image": "Assets/Jeu_Video/Wizboyz/DesertLevel.png"
       },
       {
         "heading": "Niveau de glace",
-        "text": null,
+        "text": "Le niveau de glace présente des surfaces glissantes et des plateaux à sauter.",
         "image": "Assets/Jeu_Video/Wizboyz/IceLevel.png"
       },
       {
         "heading": "Niveau de lave",
-        "text": null,
+        "text": "Le niveau de lave présente des zones de feu et des plateaux qui bougent entre les zones principales.",
         "image": "Assets/Jeu_Video/Wizboyz/LavaLevel.png"
       }
     ]
@@ -153,7 +166,13 @@
     "title": "Blood Pact",
     "shortTitle": "Blood Pact",
     "creationYear": 2026,
-    "description": "Jeu de combat réalisé avec Unity pour le game jam Break a Jam et disponible sur Windows. <a href=\"https://coffeeempire.itch.io/blood-pact\">Page de Blood Pact sur itch.io</a>.",
+    "description": "Blood Pact est un jeu de combat basé entièrement sur la physique, les joueurs doivent tourner leur caméra pour que leurs armes suivent et frappent les ennemis. La mécanique principale est de laisser le joueur choisir entre deux pouvoirs ou améliorations à la fin de chaque vague. Le choix de pouvoir est présenté sous forme de contrat avec des termes et conditions, dans lequel se cache un malus.",
+    "links": [
+      {
+        "label": "Page de Blood Pact sur itch.io",
+        "url": "https://coffeeempire.itch.io/blood-pact"
+      }
+    ],
     "contributions": [
       "Mise en place d’un système de buffs et de debuffs reposant sur des termes et des conditions."
     ],
@@ -176,17 +195,17 @@
     "sections": [
       {
         "heading": "Choix du joueur",
-        "text": null,
+        "text": "Le joueur doit choisir entre deux pouvoirs ou améliorations à la fin de chaque vague.",
         "image": "Assets/Jeu_Video/BloodPact/TermsChoice.png"
       },
       {
         "heading": "Les termes du pacte",
-        "text": null,
+        "text": "Les termes du pacte présentent des avantages et des inconvénients à considérer.",
         "image": "Assets/Jeu_Video/BloodPact/Terms.png"
       },
       {
         "heading": "Conséquences en combat",
-        "text": null,
+        "text": "Les choix effectués ont des implications directes sur la manière de combattre.",
         "image": "Assets/Jeu_Video/BloodPact/Consequences.png"
       }
     ]

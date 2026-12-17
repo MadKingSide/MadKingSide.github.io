@@ -172,6 +172,19 @@
         description.innerHTML = project.description;
         detail.append(description);
       }
+      if (Array.isArray(project.links) && project.links.length) {
+        const links = element('nav', 'project-links');
+        links.setAttribute('aria-label', 'Liens du projet');
+        project.links.forEach((link) => {
+          if (!link || !link.url || !link.label) return;
+          const anchor = element('a', 'project-link', link.label);
+          anchor.href = link.url;
+          anchor.target = '_blank';
+          anchor.rel = 'noopener noreferrer';
+          links.append(anchor);
+        });
+        if (links.childElementCount) detail.append(links);
+      }
 
       if (Array.isArray(project.contributions) && project.contributions.length) {
         const contribution = element('section', 'project-contributions');

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "reversGalactique",
+    "title": "Revers Galactique - 3D, Programmation",
+    "shortTitle": "Revers Galactique",
+    "creationYear": 2024,
+    "description": "Un jeu Unity où les joueurs affrontent des aliens avec une raquette et une balle de tennis. Réalisé en équipe dans le cadre du cours « Réalité virtuelle » par Jérémy Roy-Côté, <a href=\"https://samesthumain.github.io/\">Samuel Desmeules-Voyer</a>, <a href=\"https://alexandregervaiscode.github.io/Alexandre-Gervais-Portfolio/\">Alexandre Gervais</a> et <a href=\"https://michaelu-d.github.io/portfolio/\">Michaël Un Dupré</a>.",
+    "contributions": [
+      "Mise en place du système de déplacement des ennemis.",
+      "Création du système d’attaque.",
+      "Création d’une partie de la carte."
+    ],
+    "thumbnail": "Assets/Jeu_Video/revers_galactique/intro_frame_1.png",
+    "tags": [
+      "school",
+      "unity"
+    ],
+    "labels": [
+      "Unity",
+      "Projet d'école"
+    ],
+    "featured": false,
+    "order": 3,
+    "video": "../Assets/Jeu_Video/revers_galactique/Revers_Galactique_Trailer_Officiel.mp4",
+    "apps": [
+      "unity",
+      "vsCommunity",
+      "REAPER"
+    ],
+    "languages": [
+      "c-sharp"
+    ],
+    "sections": [
+      {
+        "heading": null,
+        "text": "Vidéo créé par Alexandre Gervais",
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "C0NDU8",
+    "title": "C0N DU8 - Programmation",
+    "shortTitle": "C0N DU8",
+    "creationYear": 2024,
+    "description": "Un jeu de course Unity où le joueur contrôle une moto à l’aide d’un vélo stationnaire. Réalisé comme projet final de technique. <a href=\"https://gearshift-games.github.io/Web-C0N-DU8/#/\">Site web du projet</a>.",
+    "contributions": [
+      "Intégration des commandes du vélo à Unity avec TouchDesigner et Arduino.",
+      "Système de détection du joueur en dernière position.",
+      "Systèmes de power-ups et de chemins multiples."
+    ],
+    "thumbnail": "Assets/Jeu_Video/C0NDU8/titre_c0ndu8.png",
+    "tags": [
+      "school",
+      "unity"
+    ],
+    "labels": [
+      "Unity",
+      "Projet d'école"
+    ],
+    "featured": true,
+    "order": 2,
+    "apps": [
+      "unity",
+      "vsCommunity",
+      "Arduino",
+      "touchdesigner"
+    ],
+    "languages": [
+      "c-sharp",
+      "c++",
+      "Python"
+    ],
+    "sections": [
+      {
+        "heading": "L'expérience C0N DU8",
+        "text": "Exposé du 17 au 21 Mars 2025 au Collège Montmorency, C0N DU8 est une expérience multimédia qui a pour but de permettre au joueurs de faire de l'exercice tout en jouant.",
+        "image": "Assets/Jeu_Video/C0NDU8/Diffusion_Complet.webp"
+      },
+      {
+        "heading": "Contrôles par vélo stationnaire",
+        "text": "Un voltmètre et une Kinect transmettent leurs données par OSC pour déterminer la vitesse et la direction de la moto.",
+        "image": "Assets/Jeu_Video/C0NDU8/05_image_gallery.webp"
+      },
+      {
+        "heading": "Classement et power-ups",
+        "text": "L’interface présente la position des joueurs et les effets des power-ups pendant la course.",
+        "image": "Assets/Jeu_Video/C0NDU8/00_image_gallery.webp"
+      },
+      {
+        "heading": "Chemins multiples",
+        "text": "Les circuits proposent plusieurs itinéraires possibles.",
+        "image": "Assets/Jeu_Video/C0NDU8/04_image_gallery.webp"
+      },
+      {
+        "heading": "Making of",
+        "text": "Vidéo réalisée par Alexandre Gervais.",
+        "video": "Assets/Jeu_Video/C0NDU8/C0N-DU8 - «Making of» et bande dannonce.mp4"
+      }
+    ]
+  },
+  {
+    "id": "wizboys",
+    "title": "Wizboys",
+    "shortTitle": "Wizboys",
+    "creationYear": 2026,
+    "description": "Wizboys réunit de 2 à 4 joueurs en local dans des duels de sorciers sur des arènes variées. Les joueurs composent leurs sorts et tentent de remporter chaque affrontement. Développé avec Unity et C# pour Nintendo Switch lors d’une game jam. <a href=\"https://www.nintendo.com/us/store/products/wizboyz-switch/\">Page du jeu sur Nintendo</a>.",
+    "contributions": [
+      "Travail sur les sorts et leur mise en place.",
+      "Travail sur le déplacement du personnage et la logique de certains niveaux.",
+      "Optimisation du jeu, intégration des effets et mise en place du système sonore."
+    ],
+    "thumbnail": "Assets/Jeu_Video/Wizboyz/AppArt.png",
+    "tags": [
+      "gameJam",
+      "switch",
+      "unity"
+    ],
+    "labels": [
+      "Game Jam",
+      "Nintendo Switch",
+      "Unity"
+    ],
+    "featured": true,
+    "order": 1,
+    "mainImage": "Assets/Jeu_Video/Wizboyz/AppLogo.png",
+    "apps": [
+      "unity"
+    ],
+    "languages": [
+      "c-sharp"
+    ],
+    "sections": [
+      {
+        "heading": "Niveau désert",
+        "text": null,
+        "image": "Assets/Jeu_Video/Wizboyz/DesertLevel.png"
+      },
+      {
+        "heading": "Niveau de glace",
+        "text": null,
+        "image": "Assets/Jeu_Video/Wizboyz/IceLevel.png"
+      },
+      {
+        "heading": "Niveau de lave",
+        "text": null,
+        "image": "Assets/Jeu_Video/Wizboyz/LavaLevel.png"
+      }
+    ]
+  },
+  {
+    "id": "bloodPact",
+    "title": "Blood Pact",
+    "shortTitle": "Blood Pact",
+    "creationYear": 2026,
+    "description": "Jeu de combat réalisé avec Unity pour le game jam Break a Jam et disponible sur Windows. <a href=\"https://coffeeempire.itch.io/blood-pact\">Page de Blood Pact sur itch.io</a>.",
+    "contributions": [
+      "Mise en place d’un système de buffs et de debuffs reposant sur des termes et des conditions."
+    ],
+    "thumbnail": "Assets/Jeu_Video/BloodPact/BloddPactLogo.png",
+    "tags": [
+      "gameJam",
+      "unity"
+    ],
+    "labels": [
+      "Game Jam",
+      "Unity"
+    ],
+    "featured": true,
+    "order": 0,
+    "mainImage": "Assets/Jeu_Video/BloodPact/BloddPactLogo.png",
+    "apps": [
+      "unity",
+      "JetBrainRider"
+    ],
+    "sections": [
+      {
+        "heading": "Choix du joueur",
+        "text": null,
+        "image": "Assets/Jeu_Video/BloodPact/TermsChoice.png"
+      },
+      {
+        "heading": "Les termes du pacte",
+        "text": null,
+        "image": "Assets/Jeu_Video/BloodPact/Terms.png"
+      },
+      {
+        "heading": "Conséquences en combat",
+        "text": null,
+        "image": "Assets/Jeu_Video/BloodPact/Consequences.png"
+      }
+    ]
+  }
+]

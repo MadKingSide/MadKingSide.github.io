@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,10 +9,11 @@
     <title>Portfolio de Jérémy Roy-Côté</title>
 </head>
 <body>
-    <nav class="nav" id="SurfaceLevel">
+    <nav class="nav nav--home" id="SurfaceLevel">
         <h1 class="myNameIs">Jérémy Roy-Côté</h1>
+        <p class="myNameIs__subtitle">Programmeur gameplay</p>
         <div class="nav__linkHolder">
-            <a href="./index.html"><h1 class="nav__link" id="MainMenu">Accueil</h1></a>
+            <a href="./index.html" aria-current="page"><h1 class="nav__link" id="MainMenu">Accueil</h1></a>
             <a href="./Projets/Projets.html"><h1 class="nav__link" id="ProjectList">Projets</h1></a>
             <a href="./Assets/CV.pdf" download="CV_jeremy_Roy-Cote"><h1 class="nav__link">Curriculum Vitae</h1></a>
         </div>
@@ -21,15 +22,8 @@
         <section class="news">
             <h2 class="news__title">Derniers projets</h2>
             <div class="swiper news__swiper">
-                <div class="swiper-wrapper news__swiper__wrapper">
-                  <div class="swiper-slide news__swiper__slide project"><img class="news__img" src=""><div class="news__swiper__text"><p class="news__text"></p></div></div>
-
-                  <div class="swiper-slide news__swiper__slide project"><img class="news__img" src=""><div class="news__swiper__text"><p class="news__text"></p></div></div>
-
-                  <div class="swiper-slide news__swiper__slide project"><img class="news__img" src=""><div class="news__swiper__text"><p class="news__text"></p></div></div>
-                </div>
+                <div class="swiper-wrapper news__swiper__wrapper"></div>
                 <div class="swiper-pagination news__swiper__pagination"></div>
-              
                 <div class="swiper-button-prev news__swiper__arrow"></div>
                 <div class="swiper-button-next news__swiper__arrow"></div>
             </div>
@@ -39,67 +33,52 @@
             <div class="about__container">
                 <img src="./Assets/photo_pro.JPG" alt="photo de Jérémy Roy-Côté">
                 <div class="about__text">
-                    <p class="about__name"><Strong>Jérémy Roy-Côté</Strong></p>
-
+                    <p class="about__name"><strong>Jérémy Roy-Côté</strong></p>
                     <p>Je suis passionné par le développement de jeu vidéo et la programmation / création de ceux-ci.</p>
-
                     <p>Je prévois créer un jeux comme projet personnel dans mon temps libre pour améliorer mes compétences de programmation.</p>
-
                     <p>Mon rêve est de pouvoir Programmer des jeux comme travail et de pouvoir continuer dans cette direction.</p>
-                </div>            
+                </div>
             </div>
         </section>
         <section class="maestro">
             <h2 class="maestro__text">Applications connues</h2>
             <div class="maestro__apps">
-                <img src="./Assets/application_logo/Arduino.png">
-                <img src="./Assets/application_logo/Photoshop.png">
-                <img src="./Assets/application_logo/After_Effects.png">
-                <img src="./Assets/application_logo/Illustrator.png">
-                <img src="./Assets/application_logo/maya.png">
-                <img src="./Assets/application_logo/touchdesigner.png">
-                <img src="./Assets/application_logo/unity.png">
-                <img src="./Assets/application_logo/max8.png">
-                <img src="./Assets/application_logo/DaVinci.png">
-                <img src="./Assets/application_logo/REAPER.png">
-                <img src="./Assets/application_logo/vscode.png">
-                <img src="./Assets/application_logo/vsCommunity.png">
+                <img src="./Assets/application_logo/Arduino.png" alt="Arduino">
+                <img src="./Assets/application_logo/touchdesigner.png" alt="TouchDesigner">
+                <img src="./Assets/application_logo/UnityDark.png" alt="Unity">
+                <img src="./Assets/application_logo/UE5Dark.png" alt="Unreal Engine 5">
+                <img src="./Assets/application_logo/REAPER.png" alt="REAPER">
+                <img src="./Assets/application_logo/vsCommunity.png" alt="Visual Studio Community">
+                <img src="./Assets/application_logo/JetBrainRider.png" alt="JetBrains Rider">
             </div>
             <hr class="maestro__separator">
             <h2 class="maestro__text">Langages connus</h2>
             <div class="maestro__lingo">
-                <img src="./Assets/application_logo/HTML5.png">
-                <img src="./Assets/application_logo/css.png">
-                <img src="./Assets/application_logo/javascript.png">
-                <img src="./Assets/application_logo/Sass.png">
-                <img src="./Assets/application_logo/php.png">
-                <img src="./Assets/application_logo/sql.png">
-                <img src="./Assets/application_logo/c-sharp.png">
-                <!--<img src="./Assets/application_logo/c++.png">-->
+                <img src="./Assets/application_logo/c-sharp.png" alt="C sharp">
+                <img src="./Assets/application_logo/c++.png" alt="C plus plus">
+                <img src="./Assets/application_logo/Python.png" alt="Python">
             </div>
         </section>
-    
-        <!-- link to the surface -->
-         <a class="OceanFloor" href="#SurfaceLevel"><img src="./Assets/upWeGo.png" alt=""></a>
-
+        <a class="OceanFloor" href="#SurfaceLevel" aria-label="Retour en haut"><img src="./Assets/upWeGo.png" alt=""></a>
     </main>
-    <footer class="foot">
+    <footer class="foot" aria-labelledby="contact-title">
+        <h2 class="foot__title" id="contact-title">Me contacter</h2>
         <div class="foot__mailHolder">
             <a href="mailto:jeremy-roy-cote@hotmail.com">jeremy-roy-cote@hotmail.com</a>
-            <hr>     
+            <hr>
         </div>
         <div class="foot__linkedin">
             <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-roy-c%C3%B4t%C3%A9/">Mon compte Linkedin</a>
-            <hr>  
+            <hr>
         </div>
         <div class="foot__github">
             <a href="https://github.com/MadKingSide/MadKingSide.github.io">Github de mon portfolio</a>
-            <hr>  
+            <hr>
         </div>
-        <p>Laval, QC</p>  
+        <p>Laval, QC</p>
     </footer>
-</body>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="./js/script.js"></script>
-<script src="./js/projectLoader.js"></script>
+
+<script src="./js/portfolio.js"></script>
+</body>
 </html>
